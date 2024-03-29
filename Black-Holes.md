@@ -1,4 +1,5 @@
-# Important Terms
+# Background
+
 
 # What's Gravity?
 
@@ -19,6 +20,28 @@
 ### They're the universe’s recycling system
 
 ### Black holes help spreads elements like seeds
+
+# Glossary
+### Electromagnetic Radiation
+The spectrum of radiant energy, which includes visible light, UV light, radio waves, and X-rays. 
+
+### Matter
+Anything that has mass and takes up space. For example, clouds are matter since water vapor has mass and takes up space. Sound waves aren’t matter since they don’t have mass and don’t take up space.
+
+### Space-Time
+A theoretical and mathematical concept that considers space and time to be inherently connected. 
+In this concept, space is dimensions (3D) and time is one. This means space-time is four dimensions (4D).
+
+### Stellar Black Hole
+These are the black holes that many think about when they hear the term “black hole.” These “regular” black holes have a mass of between 5-20 times the mass of our sun (aka solar masses).
+
+### Supermassive Black Hole
+A black hole of extremely large size and even more extreme mass. These have a mass of millions to billions of times the mass of our sun (aka solar masses).
+Note: A supermassive black hole sits at the center of most galaxies, including our own Milky Way galaxy.
+
+### Supernova
+A massive and extremely bright explosion of a star.
+
 
 # Sources
 * [A Brief History of Time](https://www.google.com/search?sca_esv=4a5a031700450f0f&rlz=1C1RXQR_enUS1067US1067&sxsrf=ACQVn0-ymnn5Umgyo6o8fu_NE3Oi7CgyDw:1711560494774&q=A+Brief+History+of+Time&stick=H4sIAAAAAAAAAONgFuLSz9U3MCxJyavMUOIAsTMKilK0pLKTrfST8vOz9RNLSzLyi6xA7GKF_LycykWs4o4KTkWZqWkKHpnFJflFlQr5aQohmbmpAGzTJgJOAAAA&sa=X&ved=2ahUKEwjZx7Xa-5SFAxWGIUQIHfBJDHQQ9OUBegQIKRAF#ip=1) (book) by Stephen Hawking
