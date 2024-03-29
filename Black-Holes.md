@@ -3,17 +3,17 @@
 
 # What's Gravity?
 
-## Gravity & Space-Time
+### Gravity & Space-Time
 
 # What Are Black Holes?
 
-## I thought black holes weren’t visible. What’s that light?
+### I thought black holes weren’t visible. What’s that light?
 
-## How big are black holes? 
+### How big are black holes? 
 
-## How do black holes form? 
+### How do black holes form? 
 
-## How do we find black holes? 
+### How do we find black holes? 
 
 # Are Black Holes Beneficial?
 
