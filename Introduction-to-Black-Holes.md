@@ -95,7 +95,9 @@ _Image Source: LIGO at CalTech_
 Despite their reputation as the mysterious, destruction beasts of the universe, black holes are an essential part of the universal ecosystem. Here's two examples:
 
 ### They're the universe’s recycling system
-Similar to how microorganisms decompose deceased plants/animals, some believe that black holes are universal recycling bins, consuming matter (like stars) that comes into their path and, later, releases a some radiation back out into the universe (picture a black hole burping after a good meal). This emitting of radiation is called Hawking Radiation, named after Stephen Hawking.
+Similar to how microorganisms decompose deceased plants/animals, some scientists believe that black holes are universal recycling bins, meaning that they consume and convert matter into [electromagnetic radiation](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#electromagnetic-radiation). Then, they later release a small amount of electromagnetic radiation back out into the universe (picture a black hole burping after a good meal). 
+
+This emitting of radiation is called Hawking Radiation, named after Stephen Hawking. Over time, this process causes the black hole to eventually "evaporate" and leave behind nothing but leftover radiation. 
 
 ![An artist depiction of a black hole emitting Hawking Radiation. A black sphere is surrounded by orbiting light from a sun it is devouring. There is also a light blue and white, spiraling stream that the black sphere is spewing out, which is the Hawking Radiation.](https://cdn.britannica.com/93/240893-138-200BD75F/Berkeley-scientists-find-a-way-to-see-invisible-black-holes.jpg?w=800&h=450&c=crop)
 
