@@ -58,11 +58,18 @@ It’s important to note that the mass of a black hole is directly proportional 
 
 ### How do black holes form? 
 
+There are a few ways we know they can form, and some additional ways scientists theorize they can form, but let’s just talk about the most common way they can form: When a massive star dies, it can become so unstable that it collapses in on itself. This process can create a black hole at the center.
+
+The specific mass and circumstances of the star death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
 
 
 ### How do we find black holes? 
 
+#### Gravitational Lensing
+When gravity is “strong” enough, it can bend even light itself. Prior to LIGO, scientists were able to locate black holes by looking for gravitational lensing surrounding a black spot. This meant that a black hole was causing the illusion. 
 
+#### Gravitational Waves
+In 2019, the Laser Interferometer Gravitational-Wave Observatory (LIGO) successfully detected gravitational waves from merging black holes. With multiple partner facilities located around the world, they were able to triangulate where the black holes were located in the universe. How all that works is an article of its own, but feel free to read a bit about it [here](https://phys.org/news/2016-02-ligo.html#:~:text=It%20is%20very%20similar%20to%20waves%20on,object%20bobs%20up%20and%20down%20several%20times.).
 
 # What's the Point of Black Holes?
 
