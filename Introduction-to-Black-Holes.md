@@ -96,7 +96,7 @@ Similar to how microorganisms decompose deceased plants/animals, some believe th
 
 This emitting of radiation is called Hawking Radiation (picture a black hole burping after a good meal). Hawking Radiation, named after Stephen Hawking, is made up of these 3 types of electromagnetic radiation: 
 * Photons: The particles that make up light. 
-* Antiparticles: A particle that's smaller than an atom and has a negative electric charge. 
+* Antiparticles: A particle that's smaller than an atom and has a negative electric charge. You might be familiar with the line "every action has an equal and opposite reaction." Antiparticles are somewhat similar to this idea, in that they are created when regular particles are created and regular particles have a positive charge. 
 * Gamma Rays: 
 
 
