@@ -92,13 +92,11 @@ _Image Source: LIGO at CalTech_
 Despite their reputation as the mysterious, destruction beasts of the universe, black holes are an essential part of the universal ecosystem. Here's two examples:
 
 ### They're the universe’s recycling system
-Similar to how microorganisms decompose deceased plants/animals, some believe that black holes are universal recycling bins, consuming matter (like stars) that comes into their path and, later, releases a little bit of radiation back into the universe. 
+Similar to how microorganisms decompose deceased plants/animals, some believe that black holes are universal recycling bins, consuming matter (like stars) that comes into their path and, later, releases a some radiation back out into the universe (picture a black hole burping after a good meal). This emitting of radiation is called Hawking Radiation, named after Stephen Hawking.
 
-This emitting of radiation is called Hawking Radiation (picture a black hole burping after a good meal). Hawking Radiation, named after Stephen Hawking, is made up of these 3 types of electromagnetic radiation: 
-* Photons: The particles that make up light. 
-* Antiparticles: A particle that's smaller than an atom and has a negative electric charge. You might be familiar with the line "every action has an equal and opposite reaction." Antiparticles are somewhat similar to this idea, in that they are created when regular particles are created and regular particles have a positive charge. 
-* Gamma Rays: 
+![An artist depiction of a black hole emitting Hawking Radiation. A black sphere is surrounded by orbiting light from a sun it is devouring. There is also a light blue and white, spiraling stream that the black sphere is spewing out, which is the Hawking Radiation.](https://cdn.britannica.com/93/240893-138-200BD75F/Berkeley-scientists-find-a-way-to-see-invisible-black-holes.jpg?w=800&h=450&c=crop)
 
+_Image Source: NASA/JPL-Caltech_
 
 ### Black holes help spreads elements like seeds
 
