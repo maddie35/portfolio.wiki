@@ -2,8 +2,16 @@
 
 
 # What's Gravity?
+Gravity is an invisible force created by all matter. The more mass an object has, the “stronger” the gravity is. 
 
 ### Gravity & Space-Time
+Draw a stick figure on a piece of paper. That figure can only experience life within that piece of paper; they can’t see or sense you. They are living on a 2D surface, like a square, where they can only move up, down, left, and right. 
+
+In a cube, which is a 3D space, we can move up, down, left, right, back, and forward.
+![Zero dimensions is a single dot. One dimension is a line. Two dimensions is a square. And three dimensions is a cube. ](https://www.mathsisfun.com/geometry/images/dimensions.svg)
+
+Picture your bed and its flat surface. The surface of your bed represents a two-dimensional (2D) world. The bowling ball represents three-dimensional (3D) space. Now, imagine placing a bowling ball in the middle of the bed. What happens to the bed? 
+![A GIF of a bowling ball being dropped onto a flat bed. When the bowling ball lands on the bed, the bed sinks down due to the bowling balls weight/mass. ](https://www.jupiterscientific.org/sciinfo/cosmology/gravitationaldepression.gif)
 
 # What Are Black Holes?
 
