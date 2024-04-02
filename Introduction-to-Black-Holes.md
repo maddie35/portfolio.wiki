@@ -2,26 +2,26 @@
 Black holes are one of the more mysterious aspects of our universe. However, even though there is a lot that we still don't know, there is a lot that we _do_ know too. Before we get into black holes, let's start with a core aspect of black holes: Gravity.  
 
 # What's Gravity?
-Gravity is an invisible force created by all matter. The more mass an object has, the “stronger” the gravity is. 
+Gravity is an invisible force created by all [matter](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#matter). The more mass an object has, the “stronger” the gravity is. 
 
 ### Gravity & Space-Time
 Draw a stick figure on a piece of paper. That figure can only experience life within that piece of paper; they can’t see or sense you. They are living on a 2D surface, like a square, where they can only move up, down, left, and right. 
 
 In a cube, which is a 3D space, we can move up, down, left, right, back, and forward.
 
-![Zero dimensions is a single dot. One dimension is a line. Two dimensions is a square. And three dimensions is a cube. ](https://www.mathsisfun.com/geometry/images/dimensions.svg)
+![Zero dimensions is a single dot. One dimension is a line. Two dimensions is a square. And three dimensions is a cube.](https://www.mathsisfun.com/geometry/images/dimensions.svg)
 
 _Image Source: MathIsFun.com_
 
 Picture your bed and its flat surface. The surface of your bed represents a two-dimensional (2D) world. The bowling ball represents three-dimensional (3D) space. Now, imagine placing a bowling ball in the middle of the bed. What happens to the bed?
 
-![A GIF of a bowling ball being dropped onto a flat bed. When the bowling ball lands on the bed, the bed sinks down due to the bowling balls weight/mass. ](https://www.jupiterscientific.org/sciinfo/cosmology/gravitationaldepression.gif)
+![A GIF of a bowling ball being dropped onto a flat bed. When the bowling ball lands on the bed, the bed sinks down due to the bowling balls weight/mass.](https://www.jupiterscientific.org/sciinfo/cosmology/gravitationaldepression.gif)
 
 _Image Source: JupiterScientific.org_
 
 As the above image shows, the bed dips to accommodate the weight/mass of the bowling ball. Those living within the 2D surface would not see any difference in their world, but the fabric of their universe has moved. 
 
-Picture this same scenario, except the bed represents 3D space and the bowling ball represents 4D space-time. In this representation, the bowling ball’s gravity is bending the fabric of space-time (4D). In 3D, we cannot _see_ this bending of space-time. 
+Picture this same scenario, except the bed represents 3D space and the bowling ball represents 4D [space-time](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#space-time). In this representation, the bowling ball’s gravity is bending the fabric of space-time (4D). In 3D, we cannot _see_ this bending of space-time. 
 
 ![A digital image with a grid layout representing the fabric of space-time of our universe. Sitting atop that, are three yellow spheres, representing three stars. The fabric of space-time is curving where the stars sit, to accommodate their mass. This curves represents gravity.](https://qph.cf2.quoracdn.net/main-qimg-cfae36d5be2bd3e1fbc52ffec10f16f6-lq)
 
@@ -29,9 +29,9 @@ _Image Source: Encyclopedia Britannica_
 
 # What Are Black Holes?
 
-A black hole is an invisible object* that holds significant mass within a tiny volume, giving it immense gravity. 
+A black hole is an invisible object* that holds significant mass within a tiny volume, giving it immense gravity. There are different types of black holes, but this introduction focuses on [stellar black holes](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#stellar-black-hole).
 
-*What we think of as a black hole is not an object because it is not composed of anything. The “shell” of a black hole is literally just space-time. A dip in the fabric of the universe without any bowling ball pushing on it. How does this happen? We have no idea (lol). Anyways, it would be more accurate to refer to it as an area of space-time, but that’s harder to picture and conceptualize so I’ll use “object.”
+* _Black holes are not technically objects because they are not composed of anything. The “shell” of a black hole is simply the fabric of space-time.  So, while it would be more accurate for me to refer to it as an area of space-time, that’s harder to imagine and conceptualize, so I’ll use “object.”_
 
 Every black hole has: 
 * An event horizon: The “edge ” of the black hole. Once past the event horizon, not even light can escape the black hole. 
@@ -54,16 +54,18 @@ _GIF found at MakeAGif.com_
 
 ### How big are black holes? 
 
-Bigger than a molecule but smaller than the universe 😆 Just kidding, kind of. A black hole can, in theory, be any size. Although, very tiny black holes don’t contain enough energy to sustain themselves for long, so they can dissipate quickly. 
+Bigger than a molecule but smaller than the universe 😆 Just kidding, kind of. A black hole can, in theory, be any size. Although, very tiny black holes don’t contain enough energy to sustain themselves for long, so they dissipate quickly. The more mass a black hole has, the longer it can sustain itself. So, if a black hole "eats" a lot of stars or other matter, it can also grow in size and mass. 
 
 It’s important to note that the mass of a black hole is directly proportional to its “surface” size. So, even a very tiny black hole still has immense mass: An atom-sized black hole would have the mass of an entire mountain. 
 
-
 ### How do black holes form? 
 
-There are a few ways we know they can form, and some additional ways scientists theorize they can form, but let’s just talk about the most common way they can form: When a massive star dies, it can become so unstable that it collapses in on itself. This process can create a black hole at the center.
+There are a few ways we know they can form, and some additional ways scientists theorize they can form, and it differs based on the type of black hole. 
 
-The specific mass and circumstances of the star death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
+Stellar black holes form when a massive star dies. This is because very large stars can become so unstable that it collapses in on itself and implodes into a black hole. The specific mass and circumstances of the star death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
+
+Supermassive black holes are another common type of black hole, but they're more mysterious. 
+
 
 
 ### How do we find black holes? 
@@ -100,7 +102,7 @@ _Image Source: NASA/JPL-Caltech_
 
 ### Black holes help spreads elements like seeds
 
-When a star dies and collapses, it can explode to create a supernova. During this event, it is common for the core of very large stars to implode as well, forming a black hole. During this implosion and explosion, some of the star's elements (e.g. carbon and oxygen) will spew out into the surrounding universe. The released elements will then float through space indefinitely, until they come across existing celestial objects to combine with or until they help form new celestial objects. 
+When a star dies and collapses, it can explode to create a [supernova](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#supernova). During this event, it is common for the core of very large stars to implode as well, forming a black hole. During this implosion and explosion, some of the star's elements (e.g. carbon and oxygen) will spew out into the surrounding universe. The released elements will then float through space indefinitely, until they come across existing celestial objects to combine with or until they help form new celestial objects. 
 
 According to scientists at the Chandra X-Ray Observatory at Harvard, "The shock waves from the explosions may also trigger the formation of new stars and new solar systems, so our existence on Earth might be due to an explosion that formed a black hole."
 
