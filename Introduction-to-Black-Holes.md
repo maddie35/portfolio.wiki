@@ -26,6 +26,20 @@ Picture this same scenario, except the bed represents 3D space and the bowling b
 
 # What Are Black Holes?
 
+A black hole is an invisible object* that holds significant mass within a tiny volume, giving it immense gravity. 
+
+*What we think of as a black hole is not an object because it is not composed of anything. The “shell” of a black hole is literally just space-time. A dip in the fabric of the universe without any bowling ball pushing on it. How does this happen? We have no idea (lol). Anyways, it would be more accurate to refer to it as an area of space-time, but that’s harder to picture and conceptualize so I’ll use “object.”
+
+Every black hole has: 
+* An event horizon: The “edge ” of the black hole. Once past the event horizon, not even light can escape the black hole. 
+* A singularity: The center of a black hole is referred to as the singularity. It is the space of infinite gravity, mass, and density. It is also infinitely small. This seems like a paradox, right? Yeah, sorry, I don’t have an answer for you lol. Black holes: Confusing scientists since the 18th century. 
+
+This is the first photo ever taken of a black hole: 
+![An image of a round, somewhat blurry ring of red-yellow-orange light in front of the black background of space. The ring of fire-colored light is the light of a star orbiting the entrance to a black hole, which is evident by the black circle at the center of the ring of light. ](https://science.nasa.gov/wp-content/uploads/2023/09/hires.jpg)
+
+_Image Source: Event Horizon Telescope Collaboration_
+
+
 ### I thought black holes weren’t visible. What’s that light?
 
 ### How big are black holes? 
