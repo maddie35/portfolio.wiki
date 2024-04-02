@@ -1,6 +1,4 @@
-COMING SOON
-
-Due to the nature of the content, the following documentation requires specific access. **Please request access from Maddie to view these:**
+Due to the secure nature of the following content, you must request _View_ access from Maddie.
 
 * [Feature Article](https://docs.google.com/document/d/1FK5MEuR4UEyeCM6E7cphVCrmGsiLluEqZGHimygS6RU/edit?usp=sharing)
 * [UX/UI Text](https://docs.google.com/spreadsheets/d/10rYTYrucScKSXIkDdoyi1cZy4fUu8AJRaqKFUFO8vO8/edit?usp=sharing)
