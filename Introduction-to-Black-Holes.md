@@ -73,6 +73,7 @@ When gravity is “strong” enough, it can bend even light itself. Prior to LIG
 _Image Source: NASA, ESA, STScI, Joseph Olmsted_
 
 Animated simulation of gravitational lensing:
+
 ![Animated simulation of gravitational lensing caused by a black hole with a galaxy passing by behind it. The black hole sits in the middle of the image and appears static. As the galaxy passes behind the black hole, the galaxy appears to grow in size around the black hole. In reality, the light of the galaxy is being reflected in multiple places around the black hole, which gives the illusion that the galaxy suddenly grew in size. Once the galaxy finishes passing behind the black hole, the galaxy appears normal size again.](https://upload.wikimedia.org/wikipedia/commons/0/03/Black_hole_lensing_web.gif?20070212213115)
 
 _Image Source: Wikipedia_
@@ -85,15 +86,22 @@ In 2019, the Laser Interferometer Gravitational-Wave Observatory (LIGO) successf
 _Image Source: LIGO at CalTech_
 
 # What's the Point of Black Holes?
-
-
+Despite their reputation as the mysterious, destruction beasts of the universe, black holes are an essential part of the universal ecosystem. 
 
 ### They're the universe’s recycling system
+Similar to how microorganisms decompose deceased plants/animals, some believe that black holes are universal recycling bins, consuming matter (like stars) that comes into their path and, later, releases a little bit of radiation back into the universe. 
 
+This emitting of radiation is called Hawking Radiation–picture a black hole burping after a good meal. Hawking Radiation, named after Stephen Hawking, is made up of these 3 types of electromagnetic radiation: 
+* Photons: The particles that make up light. 
+* Antiparticles: 
+* Gamma Rays: 
 
 
 ### Black holes help spreads elements like seeds
 
+When a black hole forms from a dying star, the collapsing star can also cause a supernova, which spews elements (e.g. carbon and oxygen) out into the surrounding universe. These elements can then float through space until they help form new celestial objects or combine with existing objects. 
+
+When a black hole consumes a star or other celestial object, the star/object will be stretched out by the force of gravity and will begin to orbit the black hole as it “falls” in. During this process, the star/object is sometimes whipped around with so much force that its collapse releases elements into the universe.
 
 
 # Glossary
