@@ -94,9 +94,9 @@ Despite their reputation as the mysterious, destruction beasts of the universe, 
 ### They're the universe’s recycling system
 Similar to how microorganisms decompose deceased plants/animals, some believe that black holes are universal recycling bins, consuming matter (like stars) that comes into their path and, later, releases a little bit of radiation back into the universe. 
 
-This emitting of radiation is called Hawking Radiation–picture a black hole burping after a good meal. Hawking Radiation, named after Stephen Hawking, is made up of these 3 types of electromagnetic radiation: 
+This emitting of radiation is called Hawking Radiation (picture a black hole burping after a good meal). Hawking Radiation, named after Stephen Hawking, is made up of these 3 types of electromagnetic radiation: 
 * Photons: The particles that make up light. 
-* Antiparticles: 
+* Antiparticles: A particle that's smaller than an atom and has a negative electric charge. 
 * Gamma Rays: 
 
 
