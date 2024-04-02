@@ -21,8 +21,11 @@ _Image Source: JupiterScientific.org_
 
 As the above image shows, the bed dips to accommodate the weight/mass of the bowling ball. Those living within the 2D surface would not see any difference in their world, but the fabric of their universe has moved. 
 
-Picture this same scenario, except the bed represents 3D space and the bowling ball represents 4D space-time. In this representation, the bowling ball’s gravity is bending the fabric of space-time (4D). In 3D, we cannot see this bending of space-time. 
+Picture this same scenario, except the bed represents 3D space and the bowling ball represents 4D space-time. In this representation, the bowling ball’s gravity is bending the fabric of space-time (4D). In 3D, we cannot _see_ this bending of space-time. 
 
+![A digital image with a grid layout representing the fabric of space-time of our universe. Sitting atop that, are three yellow spheres, representing three stars. The fabric of space-time is curving where the stars sit, to accommodate their mass. This curves represents gravity.](https://qph.cf2.quoracdn.net/main-qimg-cfae36d5be2bd3e1fbc52ffec10f16f6-lq)
+
+_Image Source: Encyclopedia Britannica_ 
 
 # What Are Black Holes?
 
