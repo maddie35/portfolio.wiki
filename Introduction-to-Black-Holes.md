@@ -86,7 +86,7 @@ In 2019, the Laser Interferometer Gravitational-Wave Observatory (LIGO) successf
 _Image Source: LIGO at CalTech_
 
 # What's the Point of Black Holes?
-Despite their reputation as the mysterious, destruction beasts of the universe, black holes are an essential part of the universal ecosystem. 
+Despite their reputation as the mysterious, destruction beasts of the universe, black holes are an essential part of the universal ecosystem. Here's two examples:
 
 ### They're the universe’s recycling system
 Similar to how microorganisms decompose deceased plants/animals, some believe that black holes are universal recycling bins, consuming matter (like stars) that comes into their path and, later, releases a little bit of radiation back into the universe. 
