@@ -19,6 +19,11 @@ Picture your bed and its flat surface. The surface of your bed represents a two-
 
 _Image Source: JupiterScientific.org_
 
+As the above image shows, the bed dips to accommodate the weight/mass of the bowling ball. Those living within the 2D surface would not see any difference in their world, but the fabric of their universe has moved. 
+
+Picture this same scenario, except the bed represents 3D space and the bowling ball represents 4D space-time. In this representation, the bowling ball’s gravity is bending the fabric 4D space-time. In 3D, we cannot see this bending of space-time. 
+
+
 # What Are Black Holes?
 
 ### I thought black holes weren’t visible. What’s that light?
