@@ -3,4 +3,4 @@ Maddie (any/all pronouns) is a technical documentation expert who's passionate a
 
 # Projects
 1. [Introduction to Black Holes](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes) (Knowledge Article)
-2. Manage Connections in the TransTech Summit App (Step-by-Step Guide)
+2. [Manage Connections in the TransTech Summit App](https://github.com/maddie35/maddies-portfolio/wiki/Manage-Connections-in-the-TransTech-Summit-App) (Step-by-Step Guide)
