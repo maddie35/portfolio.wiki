@@ -34,8 +34,8 @@ A black hole is an invisible object* that holds significant mass within a tiny v
 * _Black holes are not technically objects because they are not composed of anything. The “shell” of a black hole is simply the fabric of space-time.  So, while it would be more accurate for me to refer to it as an area of space-time, that’s harder to imagine and conceptualize, so I’ll use “object.”_
 
 Every black hole has: 
-* An event horizon: The “edge ” of the black hole. Once past the event horizon, not even light can escape the black hole. 
-* A singularity: The center of a black hole is referred to as the singularity. It is the space of infinite gravity, mass, and density. It is also infinitely small. This seems like a paradox, right? Yeah, sorry, I don’t have an answer for you lol. Black holes: Confusing scientists since the 18th century. 
+* **An event horizon:** The “edge ” of the black hole. Once past the event horizon, not even light can escape the black hole. 
+* **A singularity:** The center of a black hole is referred to as the singularity. It is the space of infinite gravity, mass, and density. It is also infinitely small. This seems like a paradox, right? Yeah, sorry, I don’t have an answer for you lol. Black holes: Confusing scientists since the 18th century. 
 
 This is the first photo ever taken of a black hole: 
 ![An image of a round, somewhat blurry ring of red-yellow-orange light in front of the black background of space. The ring of fire-colored light is the light of a star orbiting the entrance to a black hole, which is evident by the black circle at the center of the ring of light. ](https://science.nasa.gov/wp-content/uploads/2023/09/hires.jpg)
@@ -62,10 +62,9 @@ It’s important to note that the mass of a black hole is directly proportional 
 
 There are a few ways we know they can form, and some additional ways scientists theorize they can form, and it differs based on the type of black hole. 
 
-Stellar black holes form when a massive star dies. This is because very large stars can become so unstable that it collapses in on itself and implodes into a black hole. The specific mass and circumstances of the star death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
+**Stellar black holes** form when a massive star dies. This is because very large stars can become so unstable that it collapses in on itself and implodes into a black hole. The specific mass and circumstances of the star death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
 
-Supermassive black holes are another common type of black hole, but they're more mysterious. 
-
+[**Supermassive black holes**](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#supermassive-black-hole) are another common type of black hole, but they're more mysterious. One theory is that they formed at the beginning of the universe during the Big Bang due to the sudden, rapid expansion and warping of space-time. In 2023, scientists discovered the oldest supermassive black hole we've ever found: A 13.33 billion year old supermassive black hole. (For comparison, today, we exist 13.8 billion years after the Big Bang.) This discovery has led scientists to be more confident in the theory that supermassive black holes formed during the Big Bang. With continuing advances in technology, scientists expect to eventually discover even older supermassive black holes. 
 
 
 ### How do we find black holes? 
