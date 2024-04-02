@@ -31,7 +31,7 @@ _Image Source: Encyclopedia Britannica_
 
 A black hole is an invisible object* that holds significant mass within a tiny volume, giving it immense gravity. There are different types of black holes, but this introduction focuses on [stellar black holes](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#stellar-black-hole).
 
-* _Black holes are not technically objects because they are not composed of anything. The “shell” of a black hole is simply the fabric of space-time.  So, while it would be more accurate for me to refer to it as an area of space-time, that’s harder to imagine and conceptualize, so I’ll use “object.”_
+*_Black holes are not technically objects because they are not composed of anything. The “shell” of a black hole is simply the fabric of space-time.  So, while it would be more accurate for me to refer to it as an area of space-time, that’s harder to imagine and conceptualize, so I’ll use “object.”_
 
 Every black hole has: 
 * **An event horizon:** The “edge ” of the black hole. Once past the event horizon, not even light can escape the black hole. 
@@ -71,7 +71,7 @@ There are a few ways we know they can form, and some additional ways scientists 
 
 Since black holes are essentially invisible due to their ability to trap everything, including light, there are only two ways that scientists are currently able to detect them.
 
-### Gravitational Lensing
+#### Gravitational Lensing
 When gravity is “strong” enough, it can bend even light itself. Prior to LIGO, scientists were able to locate black holes by looking for gravitational lensing surrounding a black spot. This meant that a black hole was causing the illusion. 
 
 ![Digital illustration reads: Hubble Measures Deflection of Starlight by a Foreground Black Hole. The image shows a diagram of a black hole in space with a star located to the back right of the black hole. An arrow shows the star's light traveling towards the black hole and then getting caught by the gravity, causing the light to start moving to the left (aka the light is being deflected to the left side of the back hole). The light proceeds to move towards up (the observer) on the left side of the black hole. Thus, to the observer, it would look like the star is on the back left of the black hole even though it's actually on the back right.](https://stsci-opo.org/STScI-01FRKBG9P76VAWP68AN64QQJNT.jpg)
@@ -84,7 +84,7 @@ Animated simulation of gravitational lensing:
 
 _Image Source: Wikipedia_
 
-### Gravitational Waves
+#### Gravitational Waves
 In 2019, the Laser Interferometer Gravitational-Wave Observatory (LIGO) successfully detected gravitational waves from merging black holes. With multiple partner facilities located around the world, they were able to triangulate where the black holes were located in the universe. How all that works is for a Black Holes 201 lesson, but if you're curious, you can read more about it [here](https://phys.org/news/2016-02-ligo.html#:~:text=It%20is%20very%20similar%20to%20waves%20on,object%20bobs%20up%20and%20down%20several%20times.).
 
 ![An artist visualization of gravitational waves caused by two merging black holes. In the image, we see two black circles that represent two black holes orbiting each other as they begin to run into each other. We also see wave-like ripples emanating from the black holes. These ripples represent the movement of the fabric of space-time itself.](https://www.ligo.caltech.edu/system/pages/images/24/page/Gravity_Waves_StillImage.jpg?1699659823)
@@ -116,8 +116,14 @@ _Image Source: INGIMAGE_
 ### Electromagnetic Radiation
 The spectrum of radiant energy, which includes visible light, UV light, radio waves, and X-rays. 
 
+### Event Horizon
+The barrier of the black hole's opening that not even light can escape from.
+
 ### Matter
 Anything that has mass and takes up space. For example, clouds are matter since water vapor has mass and takes up space. Sound waves aren’t matter since they don’t have mass and don’t take up space.
+
+### Singularity
+The term for the scientifically puzzling black hole's core: The heart of every black hole contains infinite gravity, mass, and density within an infinitely small space.
 
 ### Space-Time
 A theoretical and mathematical concept that considers space and time to be inherently connected. 
@@ -132,7 +138,7 @@ Note: A supermassive black hole sits at the center of most galaxies, including o
 
 ### Supernova
 A massive and extremely bright explosion of a star.
-
+ 
 
 # Sources
 * [A Brief History of Time](https://www.google.com/search?sca_esv=4a5a031700450f0f&rlz=1C1RXQR_enUS1067US1067&sxsrf=ACQVn0-ymnn5Umgyo6o8fu_NE3Oi7CgyDw:1711560494774&q=A+Brief+History+of+Time&stick=H4sIAAAAAAAAAONgFuLSz9U3MCxJyavMUOIAsTMKilK0pLKTrfST8vOz9RNLSzLyi6xA7GKF_LycykWs4o4KTkWZqWkKHpnFJflFlQr5aQohmbmpAGzTJgJOAAAA&sa=X&ved=2ahUKEwjZx7Xa-5SFAxWGIUQIHfBJDHQQ9OUBegQIKRAF#ip=1) (book) by Stephen Hawking
