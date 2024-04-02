@@ -1,7 +1,8 @@
 # Add a Connection
 ### On a Computer
+**Note:** For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
+
 1. Access the Summit App from a web browser. 
-Note: For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
 2. Select **Home** > **Attendees** in the left-hand menu.
 3. In the list of attendees, locate the person you want to connect with. 
 4. Click **Add** button next to their name.
@@ -34,10 +35,11 @@ At this time, you can only block users in your Connections and only from the mob
 
 # Accept a Connection Request
 ### On a Computer
+**Note:** For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
+
 1. Click **Connections** in the left-hand menu.
 2. Click the bell icon. 
 3. Click the check box icon, which displays to the right of the user’s name.
-**Note:** For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
 
 ### In the Mobile App
 1. Tab the **Connections** icon on the Home page.
