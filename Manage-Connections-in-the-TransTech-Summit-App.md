@@ -1,6 +1,6 @@
 # Add a Connection
 ### On a Computer
-**Note:** For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
+**Note:** For a better experience, we recommend using Google Chrome when accessing the Summit App from a computer.
 
 1. Access the Summit App from a web browser. 
 2. Select **Home** > **Attendees** in the left-hand menu.
@@ -15,7 +15,7 @@
 
 
 # Remove a Connection
-At this time, you can only remove connections from a web browser. We recommend using Google Chrome for a better experience. 
+**Important:** At this time, you can only remove connections from a web browser. We also recommend using Google Chrome for a better experience. 
 
 ### On a Computer
 1. Click **Connections** in the left-hand menu.
@@ -25,7 +25,7 @@ At this time, you can only remove connections from a web browser. We recommend u
 
 
 # Block a Connection
-At this time, you can only block users in your Connections and only from the mobile app (not from a computer). 
+**Important:** At this time, you can only block users in your Connections and only from the mobile app (not from a computer). 
 
 ### In the Mobile App
 1. In the mobile app, tap the **Connections** icon.
@@ -35,7 +35,7 @@ At this time, you can only block users in your Connections and only from the mob
 
 # Accept a Connection Request
 ### On a Computer
-**Note:** For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
+**Note:** For a better experience, we recommend using Google Chrome when accessing the Summit App from a computer.
 
 1. Click **Connections** in the left-hand menu.
 2. Click the bell icon. 
