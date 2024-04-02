@@ -1,12 +1,12 @@
 # Add a Connection
-### On a Computer: 
+### On a Computer
 1. Access the Summit App from a web browser. 
 Note: For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
 2. Select **Home** > **Attendees** in the left-hand menu.
 3. In the list of attendees, locate the person you want to connect with. 
 4. Click **Add** button next to their name.
 
-### On the Mobile App: 
+### In the Mobile App
 1. Open the Summit App on your mobile device.
 2. Select the **Attendees** icon on the Home page.
 3. In the list of attendees, locate the person you want to connect with. 
@@ -16,6 +16,7 @@ Note: For a better experience, we recommend using Google Chrome to access the Su
 # Remove a Connection
 At this time, you can only remove connections from a web browser. We recommend using Google Chrome for a better experience. 
 
+### On a Computer
 1. Click **Connections** in the left-hand menu.
 2. Click the person’s name to open their profile. 
 3. In the top right-hand corner of the page, click the trash bin icon. 
@@ -23,23 +24,22 @@ At this time, you can only remove connections from a web browser. We recommend u
 
 
 # Block a Connection
-At this time, you can only block:
-* Users who are your Connections.
-* From the mobile app, not from a computer. 
+At this time, you can only block users in your Connections and only from the mobile app (not from a computer). 
 
+### In the Mobile App
 1. In the mobile app, tap the **Connections** icon.
 2. Click the person’s name to open their profile.
 3. At the bottom of the page, tab the **Block Connection** button.
 
 
 # Accept a Connection Request
-### On a Computer: 
+### On a Computer
 1. Click **Connections** in the left-hand menu.
 2. Click the bell icon. 
 3. Click the check box icon, which displays to the right of the user’s name.
 **Note:** For a better experience, we recommend using Google Chrome to access the Summit App from a computer.
 
-### On the Mobile App:
+### In the Mobile App
 1. Tab the **Connections** icon on the Home page.
 2. Click the bell icon in the top right.
 3. Click the **Add** button that displays to the right of the user’s name.
