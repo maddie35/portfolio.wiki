@@ -15,7 +15,7 @@
 
 ### How do we find black holes? 
 
-# Are Black Holes Beneficial?
+# What's the Point of Black Holes?
 
 ### They're the universe’s recycling system
 
