@@ -102,7 +102,7 @@ _Image Source: NASA/JPL-Caltech_
 
 When a star dies and collapses, it can explode to create a supernova. During this event, it is common for the core of very large stars to implode as well, forming a black hole. During this implosion and explosion, some of the star's elements (e.g. carbon and oxygen) will spew out into the surrounding universe. The released elements will then float through space indefinitely, until they come across existing celestial objects to combine with or until they help form new celestial objects. 
 
-According to scientists at the [Chandra X-Ray Observatory at Harvard](https://chandra.harvard.edu/resources/faq/black_hole/bhole-46.html), "The shock waves from the explosions may also trigger the formation of new stars and new solar systems, so our existence on Earth might be due to an explosion that formed a black hole."
+According to scientists at the Chandra X-Ray Observatory at Harvard, "The shock waves from the explosions may also trigger the formation of new stars and new solar systems, so our existence on Earth might be due to an explosion that formed a black hole."
 
 ![An artist depiction of a star death featuring a supernova and a black hole formation. A black hole is surrounded by spinning white, blue, teal, red, orange, and yellow elements from the dying star.](https://images.jpost.com/image/upload/q_auto/c_fill,g_faces:center,h_537,w_822/549998)
 
@@ -135,4 +135,5 @@ A massive and extremely bright explosion of a star.
 * [A Brief History of Time](https://www.google.com/search?sca_esv=4a5a031700450f0f&rlz=1C1RXQR_enUS1067US1067&sxsrf=ACQVn0-ymnn5Umgyo6o8fu_NE3Oi7CgyDw:1711560494774&q=A+Brief+History+of+Time&stick=H4sIAAAAAAAAAONgFuLSz9U3MCxJyavMUOIAsTMKilK0pLKTrfST8vOz9RNLSzLyi6xA7GKF_LycykWs4o4KTkWZqWkKHpnFJflFlQr5aQohmbmpAGzTJgJOAAAA&sa=X&ved=2ahUKEwjZx7Xa-5SFAxWGIUQIHfBJDHQQ9OUBegQIKRAF#ip=1) (book) by Stephen Hawking
 * [Hawking on the Big Bang and Black Holes, Vol. 8](https://www.google.com/search?q=Hawking+on+the+big+bang+and+black+holes+volume+8&sca_esv=4a5a031700450f0f&rlz=1C1RXQR_enUS1067US1067&sxsrf=ACQVn0-09kSIjz9cZFN8YbvnjJnfNaGU7g%3A1711560854990&ei=llgEZuuJPI2hur8PguiP4Ac&ved=0ahUKEwjrrJeG_ZSFAxWNkO4BHQL0A3wQ4dUDCBA&uact=5&oq=Hawking+on+the+big+bang+and+black+holes+volume+8&gs_lp=Egxnd3Mtd2l6LXNlcnAiMEhhd2tpbmcgb24gdGhlIGJpZyBiYW5nIGFuZCBibGFjayBob2xlcyB2b2x1bWUgOEgAUABYAHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgCgAgCYAwCSBwCgBwA&sclient=gws-wiz-serp) (book) by Stephen Hawking
 * [Hawking Radiation](https://jila.colorado.edu/~ajsh/bh/hawk.html#:~:text=The%20Hawking%20radiation%20itself%20would,might%20look%20like%20a%20dud.) (webpage) by University of Colorado, Boulder
+* [Q&A: Black Holes](https://chandra.harvard.edu/resources/faq/black_hole/bhole-46.html) by Chandra X-Ray Observatory at Harvard
 
