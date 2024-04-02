@@ -1,5 +1,5 @@
 # Background
-
+Black holes are one of the more mysterious aspects of our universe. However, even though there is a lot that we still don't know, there is a lot that we _do_ know too. Before we get into black holes, let's start with a core aspect of black holes: Gravity.  
 
 # What's Gravity?
 Gravity is an invisible force created by all matter. The more mass an object has, the “stronger” the gravity is. 
