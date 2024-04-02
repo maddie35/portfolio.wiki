@@ -104,9 +104,9 @@ When a star dies and collapses, it can explode to create a supernova. During thi
 
 According to scientists at the [Chandra X-Ray Observatory at Harvard](https://chandra.harvard.edu/resources/faq/black_hole/bhole-46.html), "The shock waves from the explosions may also trigger the formation of new stars and new solar systems, so our existence on Earth might be due to an explosion that formed a black hole."
 
-![An artist depiction of a star death featuring a supernova and a black hole formation. ](https://images.jpost.com/image/upload/q_auto/c_fill,g_faces:center,h_537,w_822/549998)
+![An artist depiction of a star death featuring a supernova and a black hole formation. A black hole is surrounded by spinning white, blue, teal, red, orange, and yellow elements from the dying star.](https://images.jpost.com/image/upload/q_auto/c_fill,g_faces:center,h_537,w_822/549998)
 
-_Image Source: _
+_Image Source: INGIMAGE_
 
 
 # Glossary
