@@ -100,9 +100,13 @@ _Image Source: NASA/JPL-Caltech_
 
 ### Black holes help spreads elements like seeds
 
-When a black hole forms from a dying star, the collapsing star can also cause a supernova, which spews elements (e.g. carbon and oxygen) out into the surrounding universe. These elements can then float through space until they help form new celestial objects or combine with existing objects. 
+When a star dies and collapses, it can explode to create a supernova. During this event, it is common for the core of very large stars to implode as well, forming a black hole. During this implosion and explosion, some of the star's elements (e.g. carbon and oxygen) will spew out into the surrounding universe. The released elements will then float through space indefinitely, until they come across existing celestial objects to combine with or until they help form new celestial objects. 
 
-When a black hole consumes a star or other celestial object, the star/object will be stretched out by the force of gravity and will begin to orbit the black hole as it “falls” in. During this process, the star/object is sometimes whipped around with so much force that its collapse releases elements into the universe.
+According to scientists at the [Chandra X-Ray Observatory at Harvard](https://chandra.harvard.edu/resources/faq/black_hole/bhole-46.html), "The shock waves from the explosions may also trigger the formation of new stars and new solar systems, so our existence on Earth might be due to an explosion that formed a black hole."
+
+![An artist depiction of a star death featuring a supernova and a black hole formation. ](https://images.jpost.com/image/upload/q_auto/c_fill,g_faces:center,h_537,w_822/549998)
+
+_Image Source: _
 
 
 # Glossary
@@ -117,10 +121,10 @@ A theoretical and mathematical concept that considers space and time to be inher
 In this concept, space is dimensions (3D) and time is one. This means space-time is four dimensions (4D).
 
 ### Stellar Black Hole
-These are the black holes that many think about when they hear the term “black hole.” These “regular” black holes have a mass of between 5-20 times the mass of our sun (aka solar masses).
+These are the black holes that many think about when they hear the term “black hole.” These “regular” black holes are 5-20 times more massive than our sun.
 
 ### Supermassive Black Hole
-A black hole of extremely large size and even more extreme mass. These have a mass of millions to billions of times the mass of our sun (aka solar masses).
+A black hole of extremely large size and even more extreme mass. These have a mass of millions to billions of times more massive than our sun.
 Note: A supermassive black hole sits at the center of most galaxies, including our own Milky Way galaxy.
 
 ### Supernova
