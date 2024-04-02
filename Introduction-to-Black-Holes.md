@@ -34,7 +34,7 @@ A black hole is an invisible object* that holds significant mass within a tiny v
 *_Black holes are not technically objects because they are not composed of anything. The “shell” of a black hole is simply the fabric of space-time.  So, while it would be more accurate for me to refer to it as an area of space-time, that’s harder to imagine and conceptualize, so I’ll use “object.”_
 
 Every black hole has: 
-* **An event horizon:** The “edge ” of the black hole. Once past the event horizon, not even light can escape the black hole. 
+* **An event horizon:** The “edge” of the black hole's entrance. Once something moves past the event horizon, it cannot escape.
 * **A singularity:** The center of a black hole is referred to as the singularity. It is the space of infinite gravity, mass, and density. It is also infinitely small. This seems like a paradox, right? Yeah, sorry, I don’t have an answer for you lol. Black holes: Confusing scientists since the 18th century. 
 
 This is the first photo ever taken of a black hole: 
@@ -119,7 +119,7 @@ _Image Source: INGIMAGE_
 The spectrum of radiant energy, which includes visible light, UV light, radio waves, and X-rays. 
 
 ### Event Horizon
-The barrier of the black hole's opening that not even light can escape from.
+The gravitational "boundary" of a black hole that not even light can escape from.
 
 ### Matter
 Anything that has mass and takes up space. For example, clouds are matter since water vapor has mass and takes up space. Sound waves aren’t matter since they don’t have mass and don’t take up space.
