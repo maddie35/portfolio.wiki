@@ -49,11 +49,11 @@ That light is coming from a star that the black hole is “eating.” When an ob
 _GIF found at MakeAGif.com_
 
 
-
-
-
 ### How big are black holes? 
 
+Bigger than a molecule but smaller than the universe 😆 Just kidding, kind of. A black hole can, in theory, be any size. Although, very tiny black holes don’t contain enough energy to sustain themselves for long, so they can dissipate quickly. 
+
+It’s important to note that the mass of a black hole is directly proportional to its “surface” size. So, even a very tiny black hole still has immense mass: An atom-sized black hole would have the mass of an entire mountain. 
 
 
 ### How do black holes form? 
