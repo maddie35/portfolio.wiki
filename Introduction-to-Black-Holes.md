@@ -60,7 +60,7 @@ It’s important to note that the mass of a black hole is directly proportional 
 
 ### How do black holes form? 
 
-There are a few ways we know they can form, and some additional ways scientists theorize they can form, and it differs based on the type of black hole. 
+There are a few ways we know they can form, and some additional ways scientists theorize they can form, and it differs based on the type of black hole. Here are how two of the most common black holes form: 
 
 **Stellar black holes** form when a massive star dies. This is because very large stars can become so unstable that it collapses in on itself and implodes into a black hole. The specific mass and circumstances of the star death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
 
@@ -69,7 +69,9 @@ There are a few ways we know they can form, and some additional ways scientists 
 
 ### How do we find black holes? 
 
-#### Gravitational Lensing
+Since black holes are essentially invisible due to their ability to trap everything, including light, there are only two ways that scientists are currently able to detect them.
+
+### Gravitational Lensing
 When gravity is “strong” enough, it can bend even light itself. Prior to LIGO, scientists were able to locate black holes by looking for gravitational lensing surrounding a black spot. This meant that a black hole was causing the illusion. 
 
 ![Digital illustration reads: Hubble Measures Deflection of Starlight by a Foreground Black Hole. The image shows a diagram of a black hole in space with a star located to the back right of the black hole. An arrow shows the star's light traveling towards the black hole and then getting caught by the gravity, causing the light to start moving to the left (aka the light is being deflected to the left side of the back hole). The light proceeds to move towards up (the observer) on the left side of the black hole. Thus, to the observer, it would look like the star is on the back left of the black hole even though it's actually on the back right.](https://stsci-opo.org/STScI-01FRKBG9P76VAWP68AN64QQJNT.jpg)
@@ -82,7 +84,7 @@ Animated simulation of gravitational lensing:
 
 _Image Source: Wikipedia_
 
-#### Gravitational Waves
+### Gravitational Waves
 In 2019, the Laser Interferometer Gravitational-Wave Observatory (LIGO) successfully detected gravitational waves from merging black holes. With multiple partner facilities located around the world, they were able to triangulate where the black holes were located in the universe. How all that works is for a Black Holes 201 lesson, but if you're curious, you can read more about it [here](https://phys.org/news/2016-02-ligo.html#:~:text=It%20is%20very%20similar%20to%20waves%20on,object%20bobs%20up%20and%20down%20several%20times.).
 
 ![An artist visualization of gravitational waves caused by two merging black holes. In the image, we see two black circles that represent two black holes orbiting each other as they begin to run into each other. We also see wave-like ripples emanating from the black holes. These ripples represent the movement of the fabric of space-time itself.](https://www.ligo.caltech.edu/system/pages/images/24/page/Gravity_Waves_StillImage.jpg?1699659823)
