@@ -72,6 +72,12 @@ When gravity is “strong” enough, it can bend even light itself. Prior to LIG
 
 _Image Source: NASA, ESA, STScI, Joseph Olmsted_
 
+![Animated simulation of gravitational lensing caused by a black hole with a galaxy passing by behind it. The black hole sits in the middle of the image and appears static. As the galaxy passes behind the black hole, the galaxy appears to grow in size around the black hole. In reality, the light of the galaxy is being reflected in multiple places around the black hole, which gives the illusion that the galaxy suddenly grew in size. Once the galaxy finishes passing behind the black hole, the galaxy appears normal size again.](https://upload.wikimedia.org/wikipedia/commons/0/03/Black_hole_lensing_web.gif?20070212213115)
+
+_Image Source: Wikipedia_
+
+
+
 #### Gravitational Waves
 In 2019, the Laser Interferometer Gravitational-Wave Observatory (LIGO) successfully detected gravitational waves from merging black holes. With multiple partner facilities located around the world, they were able to triangulate where the black holes were located in the universe. How all that works is an article of its own, but feel free to read a bit about it [here](https://phys.org/news/2016-02-ligo.html#:~:text=It%20is%20very%20similar%20to%20waves%20on,object%20bobs%20up%20and%20down%20several%20times.).
 
