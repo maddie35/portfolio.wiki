@@ -42,17 +42,39 @@ _Image Source: Event Horizon Telescope Collaboration_
 
 ### I thought black holes weren’t visible. What’s that light?
 
+That light is coming from a star that the black hole is “eating.” When an object, like a star, gets caught in a black hole’s gravity, it will often orbit the black hole while it gets stretched apart due to the black hole's immense gravity. (Imagine if Hans Christian Anderson created a dark, twisted spiral wishing well.)
+
+![A GIF of a green spiral wishing well. Someone has placed two coins on it, which are now spiraling down the sides of the well towards the bottom, where there's a hole that leads to somewhere we can't see. But we can assume it's some sort of collection box to collect all the coins. The camera adjusts it's angle and we see a silver elephant on the edge of the well for decoration.](https://i.makeagif.com/media/9-12-2022/Pfu8rp.gif)
+
+_GIF found at MakeAGif.com_
+
+
+
+
+
 ### How big are black holes? 
+
+
 
 ### How do black holes form? 
 
+
+
 ### How do we find black holes? 
+
+
 
 # What's the Point of Black Holes?
 
+
+
 ### They're the universe’s recycling system
 
+
+
 ### Black holes help spreads elements like seeds
+
+
 
 # Glossary
 ### Electromagnetic Radiation
