@@ -62,9 +62,9 @@ It’s important to note that the mass of a black hole is directly proportional 
 
 There are a few ways we know they can form, and some additional ways scientists theorize they can form, and it differs based on the type of black hole. Here are how two of the most common black holes form: 
 
-**Stellar black holes** form when a massive star dies. This is because very large stars can become so unstable that it collapses in on itself and implodes into a black hole. The specific mass and circumstances of the star death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
+**Stellar black holes** form when a massive star dies. This is because a very large star can become so unstable that it collapses in on itself and implodes into a black hole. The specific mass and circumstances of the star's death determine if a black hole will form, or not. For instance, the larger the star, the more likely a black hole will form during the star’s collapse. 
 
-[**Supermassive black holes**](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#supermassive-black-hole) are another common type of black hole, but they're more mysterious. One theory is that they formed at the beginning of the universe during the Big Bang due to the sudden, rapid expansion and warping of space-time. In 2023, scientists discovered the oldest supermassive black hole we've ever found: A 13.33 billion year old supermassive black hole. (For comparison, today, we exist 13.8 billion years after the Big Bang.) This discovery has led scientists to be more confident in the theory that supermassive black holes formed during the Big Bang. With continuing advances in technology, scientists expect to eventually discover even older supermassive black holes. 
+[**Supermassive black holes**](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#supermassive-black-hole) are another common type of black hole, but they're more mysterious. One theory is that they formed at the beginning of the universe during the Big Bang due to the sudden, rapid expansion and warping of space-time. In 2023, scientists discovered the oldest supermassive black hole we've ever found: A 13.33 billion-year-old supermassive black hole. (For comparison, today, we exist 13.8 billion years after the Big Bang.) This discovery has led scientists to be more confident in the theory that supermassive black holes formed during the Big Bang. With continuing advances in technology, scientists expect to eventually discover even older supermassive black holes. 
 
 
 ### How do we find black holes? 
@@ -92,24 +92,24 @@ In 2019, the Laser Interferometer Gravitational-Wave Observatory (LIGO) successf
 _Image Source: LIGO at CalTech_
 
 # What's the Point of Black Holes?
-Despite their reputation as the mysterious, destruction beasts of the universe, black holes are an essential part of the universal ecosystem. Here's two examples:
+Despite their reputation as the mysterious, destructive beasts of the universe, black holes are an essential part of the universal ecosystem. Here are two examples:
 
 ### They're the universe’s recycling system
 Similar to how microorganisms decompose deceased plants/animals, some scientists believe that black holes are universal recycling bins, meaning that they consume and convert matter into [electromagnetic radiation](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#electromagnetic-radiation). Then, they later release a small amount of electromagnetic radiation back out into the universe (picture a black hole burping after a good meal). 
 
 This emitting of radiation is called Hawking Radiation, named after Stephen Hawking. Over time, this process causes the black hole to eventually "evaporate" and leave behind nothing but leftover radiation. 
 
-![An artist depiction of a black hole emitting Hawking Radiation. A black sphere is surrounded by orbiting light from a sun it is devouring. There is also a light blue and white, spiraling stream that the black sphere is spewing out, which is the Hawking Radiation.](https://cdn.britannica.com/93/240893-138-200BD75F/Berkeley-scientists-find-a-way-to-see-invisible-black-holes.jpg?w=800&h=450&c=crop)
+![An artist's depiction of a black hole emitting Hawking Radiation. A black sphere is surrounded by orbiting light from a sun it is devouring. There is also a light blue and white, spiraling stream that the black sphere is spewing out, which is the Hawking Radiation.](https://cdn.britannica.com/93/240893-138-200BD75F/Berkeley-scientists-find-a-way-to-see-invisible-black-holes.jpg?w=800&h=450&c=crop)
 
 _Image Source: NASA/JPL-Caltech_
 
-### Black holes help spreads elements like seeds
+### Black holes help spread elements like seeds
 
-When a star dies and collapses, it can explode to create a [supernova](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#supernova). During this event, it is common for the core of very large stars to implode as well, forming a black hole. During this implosion and explosion, some of the star's elements (e.g. carbon and oxygen) will spew out into the surrounding universe. The released elements will then float through space indefinitely, until they come across existing celestial objects to combine with or until they help form new celestial objects. 
+When a star dies and collapses, it can explode to create a [supernova](https://github.com/maddie35/maddies-portfolio/wiki/Introduction-to-Black-Holes#supernova). During this event, it is common for the core of very large stars to implode as well, forming a black hole. During this implosion and explosion, some of the star's elements (e.g. carbon and oxygen) will spew out into the surrounding universe. The released elements will then float through space indefinitely until they come across existing celestial objects to combine with or until they help form new celestial objects. 
 
 According to scientists at the Chandra X-Ray Observatory at Harvard, "The shock waves from the explosions may also trigger the formation of new stars and new solar systems, so our existence on Earth might be due to an explosion that formed a black hole."
 
-![An artist depiction of a star death featuring a supernova and a black hole formation. A black hole is surrounded by spinning white, blue, teal, red, orange, and yellow elements from the dying star.](https://images.jpost.com/image/upload/q_auto/c_fill,g_faces:center,h_537,w_822/549998)
+![An artist's depiction of a star death featuring a supernova and a black hole formation. A black hole is surrounded by spinning white, blue, teal, red, orange, and yellow elements from the dying star.](https://images.jpost.com/image/upload/q_auto/c_fill,g_faces:center,h_537,w_822/549998)
 
 _Image Source: INGIMAGE_
 
